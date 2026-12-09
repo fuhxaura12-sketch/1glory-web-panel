@@ -1,0 +1,8 @@
+aiohttp
+urllib3
+pycryptodome
+google-play-scraper
+colorama
+requests
+httpx
+python-cfonts
